@@ -10,4 +10,4 @@ if [ -z "$HYPERFRAMES_BROWSER_PATH" ]; then
   done
   [ -n "$HYPERFRAMES_BROWSER_PATH" ] && export HYPERFRAMES_BROWSER_PATH
 fi
-exec npx -y "hyperframes@${HYPERFRAMES_VERSION:-0.8.184}" "$@"
+exec npx -y "hyperframes@${HYPERFRAMES_VERSION:-0.10.85}" "$@"

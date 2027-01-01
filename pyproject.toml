@@ -1,6 +1,6 @@
 [tool.ruff]
 line-length = 180
-target-version = "py39"
+target-version = "py312"
 extend-exclude = ["kits"]
 
 [tool.ruff.lint]

@@ -1,4 +1,4 @@
-"""Small helpers shared by the scripts. Python 3.9+, FFmpeg on PATH."""
+"""Small helpers shared by the scripts. Python 3.12+, FFmpeg on PATH."""
 import json
 import os
 import subprocess

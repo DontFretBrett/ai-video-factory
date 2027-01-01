@@ -32,15 +32,19 @@ Supporting skills: [narration and sound](skills/narration-and-sound/SKILL.md), [
 
 ## Get started
 
-**You need** [Node 22+](https://nodejs.org), Python 3.9+, [FFmpeg](https://ffmpeg.org) and an AI coding assistant that can run commands.
+**You need** [Node 22+](https://nodejs.org), Python 3.12+, [FFmpeg](https://ffmpeg.org) and an AI coding assistant that can run commands.
 
 ```bash
 git clone https://github.com/DontFretBrett/ai-video-factory.git
 cd ai-video-factory
-python3 -m pip install -r requirements.txt     # a virtual environment is a good idea
+python3 -m venv .venv && . .venv/bin/activate   # needs Python 3.12 or newer: check with python3 --version
+python3 -m pip install -r requirements.txt
 python3 scripts/doctor.py                      # says what is ready and what is missing
 bash examples/hello-video/make.sh              # renders a 16-second video to prove it all works
 ```
+
+The Python that comes with macOS is too old. `brew install python` gets a current one. Activate `.venv` in each new terminal
+before you run a script.
 
 ### Connect your assistant
 
