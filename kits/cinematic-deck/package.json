@@ -14,11 +14,11 @@
     "check": "node build.mjs && node tools/shoot.mjs --trans && node tools/motion.mjs && node tools/smoke.mjs"
   },
   "dependencies": {
-    "three": "^0.170.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
-    "playwright": "^1.65.1"
+    "playwright": "^1.66.1"
   },
   "license": "MIT"
 }
