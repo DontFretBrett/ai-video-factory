@@ -1,0 +1,10 @@
+{
+  "name": "ai-video-factory",
+  "version": "0.1.0",
+  "description": "Plan, write, score, render and check videos with an AI assistant: motion graphics, cinematic decks, clip documentaries, fact videos, AI scenes and music videos.",
+  "author": {"name": "DontFretBrett", "url": "https://github.com/DontFretBrett"},
+  "homepage": "https://github.com/DontFretBrett/ai-video-factory",
+  "repository": "https://github.com/DontFretBrett/ai-video-factory",
+  "license": "MIT",
+  "keywords": ["video", "motion-graphics", "hyperframes", "gsap", "ffmpeg", "narration", "webgl", "youtube"]
+}

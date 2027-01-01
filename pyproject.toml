@@ -1,0 +1,16 @@
+[tool.ruff]
+line-length = 180
+target-version = "py39"
+extend-exclude = ["kits"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "S"]
+# E731 short lambdas; S310/S603/S607 these tools call ffmpeg and fixed https APIs; S324 sha1 is a cache key; S101 asserts in tests and data checks
+ignore = ["E731", "E741", "S310", "S603", "S607", "S324", "S101", "S311", "B023", "B905"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["_lib", "conftest", "check_repo", "clip_words", "commons_photos", "transcript_check"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]

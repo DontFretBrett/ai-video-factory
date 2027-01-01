@@ -1,0 +1,12 @@
+name: Idea or lesson learned
+description: Suggest a skill, a script, or a rule that would have saved you time
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: What were you trying to make, and what got in the way?}
+    validations: {required: true}
+  - type: textarea
+    id: idea
+    attributes: {label: What would have helped?, description: "For a lesson: what went wrong, how you noticed, and the rule that prevents it."}
+    validations: {required: true}

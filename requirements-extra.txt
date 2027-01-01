@@ -1,0 +1,2 @@
+# only for scripts/smooth_move.py
+opencv-python-headless>=4.8

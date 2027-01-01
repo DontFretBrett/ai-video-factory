@@ -1,0 +1,8 @@
+{
+  "name": "ai-video-factory",
+  "description": "Skills and tools for making videos with an AI assistant",
+  "owner": {"name": "DontFretBrett"},
+  "plugins": [
+    {"name": "ai-video-factory", "source": "./", "description": "Plan, write, score, render and check videos with an AI assistant."}
+  ]
+}
