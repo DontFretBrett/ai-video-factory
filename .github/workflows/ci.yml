@@ -19,7 +19,13 @@ jobs:
         with: {python-version: "3.15"}
       - name: Repo is clean (no personal data, media, broken links)
         run: python3 scripts/check_repo.py
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Install FFmpeg (retry if a mirror stalls)
+        run: |
+          for n in 1 2 3; do
+            sudo timeout -k 5 90 sh -c 'apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg fonts-dejavu-core' && exit 0
+            sudo dpkg --configure -a || true
+          done
+          exit 1
       - run: python3 -m pip install -q -r requirements.txt -r requirements-dev.txt -r requirements-extra.txt
       - run: ruff check .
       - run: bash -n scripts/*.sh scripts/mac/*.sh examples/hello-video/make.sh
@@ -32,7 +38,13 @@ jobs:
         with: {persist-credentials: false}
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with: {python-version: "3.12"} # the oldest version the README promises
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Install FFmpeg (retry if a mirror stalls)
+        run: |
+          for n in 1 2 3; do
+            sudo timeout -k 5 90 sh -c 'apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg fonts-dejavu-core' && exit 0
+            sudo dpkg --configure -a || true
+          done
+          exit 1
       - run: python3 -m pip install -q -r requirements.txt -r requirements-dev.txt
       - run: python3 -m pytest -q
   deck:
