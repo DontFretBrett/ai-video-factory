@@ -2,7 +2,7 @@
 
 [HyperFrames](https://github.com/heygen-com/hyperframes) (HeyGen, Apache-2.0) renders HTML + a seekable
 GSAP timeline to MP4 with FFmpeg. It adds a linter, layout/contrast checks, snapshots and audio muxing.
-Verified with `hyperframes@0.8.184` (2026-10-21). Remotion is the React alternative; its license requires a
+Verified with `hyperframes@0.10.85` (2027-01-01). Remotion is the React alternative; its license requires a
 paid company license above a size threshold, and it means rewriting in React.
 
 ## Setup without installing anything globally
@@ -19,8 +19,8 @@ cd my-project && /path/to/ai-video-factory/scripts/hf.sh check
   `puppeteer_dev_chrome_profile`). It stops by itself. If you stop it sooner, stop only the process
   IDs your own render started: a name match can hit another project's render.
 - Caches: ~100 MB in `~/.npm/_npx`, a few MB in `~/.cache/hyperframes`. Generated `.hyperframes/` in the project: gitignore it.
-- In zsh, `HF="npx -y hyperframes"; $HF check` does **not** word-split. Use a function `hf() { npx -y hyperframes@0.8.184 "$@"; }` or a `#!/bin/sh` script.
-- Vendor GSAP into `assets/gsap.min.js` (`npm pack gsap@3.15.0`; standard no-charge license) so renders don't depend on a CDN.
+- In zsh, `HF="npx -y hyperframes"; $HF check` does **not** word-split. Use a function `hf() { npx -y hyperframes@0.10.85 "$@"; }` or a `#!/bin/sh` script.
+- Vendor GSAP into `assets/gsap.min.js` (`npm pack gsap@3.15.1`; standard no-charge license) so renders don't depend on a CDN.
 
 ## Composition contract (what bit us)
 

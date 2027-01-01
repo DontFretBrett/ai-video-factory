@@ -17,7 +17,7 @@ This repo is a toolkit for making videos. Two different jobs happen here; know w
 - This repo is public. No personal names, paths, e-mail addresses, client work, keys, footage, fonts or audio.
 - A new lesson needs three things: what went wrong, how it was caught, and the rule that prevents it.
 - Skills: folder name equals `name`, a description that says what it does and when to use it, under 500 lines, detail in `references/`.
-- Scripts: Python 3.9+, standard library plus numpy and Pillow unless documented, no telemetry, a docstring with an example.
+- Scripts: Python 3.12+, standard library plus numpy and Pillow unless documented, no telemetry, a docstring with an example.
 - Anything that can cost money must show the amount and require an explicit limit.
 - Say in `docs/how-it-was-tested.md` what you ran and what you did not.
 - `kits/cinematic-deck` has its own rules in its `CLAUDE.md`.

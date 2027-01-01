@@ -2,6 +2,7 @@
 
 | Problem | Likely cause and fix |
 |---|---|
+| `No matching distribution` for numpy or Pillow | Your Python is older than 3.12. Install a current one, then recreate `.venv` |
 | Nothing renders, empty output | In zsh `$CMD args` does not split words. Use `scripts/hf.sh` |
 | "multiple root compositions" | Two HTML files in the project root. Keep templates in `src/` |
 | Headline never appears | Its cue word is missing from the timings. Fail the build on missing cues |

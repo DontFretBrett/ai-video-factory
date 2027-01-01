@@ -4,8 +4,9 @@ set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd); root=$(cd "$here/../.." && pwd)
 work=$here/build/project; mkdir -p "$work/assets"
 cp "$here/index.html" "$work/index.html"
-if [ ! -s "$work/assets/gsap.min.js" ]; then
-  tmp=$(mktemp -d); (cd "$tmp" && npm pack --silent gsap@3.15.0 >/dev/null && tar xzf gsap-3.15.0.tgz)
+gsap=3.15.1
+if ! grep -q "GSAP $gsap" "$work/assets/gsap.min.js" 2>/dev/null; then
+  tmp=$(mktemp -d); (cd "$tmp" && npm pack --silent "gsap@$gsap" >/dev/null && tar xzf "gsap-$gsap.tgz")
   cp "$tmp/package/dist/gsap.min.js" "$work/assets/"; rm -rf "$tmp"
 fi
 python3 "$root/scripts/score.py" "$here/arrangement.json" "$here/build/score.wav"

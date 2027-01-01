@@ -24,7 +24,7 @@ def main():
             bad.append(name)
 
     print('Required')
-    row(sys.version_info >= (3, 9), 'Python 3.9+', platform.python_version())
+    row(sys.version_info >= (3, 12), 'Python 3.12+', platform.python_version() + ('' if sys.version_info >= (3, 12) else ' is too old; see "Get started" in the README'))
     row(importlib.util.find_spec('numpy') is not None, 'numpy', 'pip install -r requirements.txt')
     row(importlib.util.find_spec('PIL') is not None, 'Pillow', 'pip install -r requirements.txt')
     node = out('node', '--version')
